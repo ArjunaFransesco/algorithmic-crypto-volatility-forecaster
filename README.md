@@ -117,6 +117,6 @@ jupyter notebook notebooks/algorithmic_crypto_volatility_forecaster_pipeline.ipy
 - **Portfolio Website**: [https://github.com/ArjunaFransesco/arjuna-portfolio](https://github.com/ArjunaFransesco/arjuna-portfolio)
 
 
-<!-- Last Maintenance Audit: 2026-12-29 -->
+<!-- Last Maintenance Audit: 2026-12-30 -->
 <!-- Audit Sync: 09:02:11.734521 #19 -->
 <!-- Audit Sync: 09:01:39.706921 #27 -->
